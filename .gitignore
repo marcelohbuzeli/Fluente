@@ -1,0 +1,4 @@
+node_modules/
+.cache/
+ferramentas/.vapid.json
+.DS_Store
